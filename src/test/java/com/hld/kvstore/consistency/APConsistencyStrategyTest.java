@@ -2,7 +2,6 @@ package com.hld.kvstore.consistency;
 
 import com.hld.kvstore.node.ClusterNode;
 import com.hld.kvstore.node.NodeStatus;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.Optional;
@@ -14,7 +13,6 @@ import static org.junit.jupiter.api.Assertions.*;
  * Just implement APConsistencyStrategy per the contract in its javadoc
  * until these pass.
  */
-@Disabled("Disabled until trainee completes the required TODO files")
 class APConsistencyStrategyTest {
 
     private final APConsistencyStrategy strategy = new APConsistencyStrategy();

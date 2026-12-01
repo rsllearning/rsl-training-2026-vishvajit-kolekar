@@ -1,6 +1,5 @@
 package com.hld.kvstore.ring;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.HashMap;
@@ -17,7 +16,6 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
  * consistent hashing must move meaningfully fewer keys than naive hashing
  * when a node is added.
  */
-@Disabled("Disabled until trainee completes the required TODO files")
 class HashingStrategyComparisonTest {
 
     private double fractionMovedOnNodeAdd(HashingStrategy strategy) {

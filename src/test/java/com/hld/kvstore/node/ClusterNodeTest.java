@@ -1,6 +1,5 @@
 package com.hld.kvstore.node;
 
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.Optional;
@@ -11,7 +10,6 @@ import static org.junit.jupiter.api.Assertions.*;
  * Provided test suite — you do not need to write or modify these tests.
  * Just implement ClusterNode's doPut/doGet/doDelete until these pass.
  */
-@Disabled("Disabled until trainee completes the required TODO files")
 class ClusterNodeTest {
 
     @Test

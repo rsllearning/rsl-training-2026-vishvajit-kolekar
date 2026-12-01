@@ -3,7 +3,6 @@ package com.hld.kvstore.consistency;
 import com.hld.kvstore.node.ClusterNode;
 import com.hld.kvstore.node.NodeStatus;
 import com.hld.kvstore.node.NodeUnreachableException;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.Optional;
@@ -15,7 +14,6 @@ import static org.junit.jupiter.api.Assertions.*;
  * Just implement CPConsistencyStrategy per the contract in its javadoc
  * until these pass.
  */
-@Disabled("Disabled until trainee completes the required TODO files")
 class CPConsistencyStrategyTest {
 
     private final CPConsistencyStrategy strategy = new CPConsistencyStrategy();

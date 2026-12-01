@@ -6,7 +6,6 @@ import com.hld.kvstore.replication.ReplicationManager;
 import com.hld.kvstore.replication.ReplicationMode;
 import com.hld.kvstore.ring.ConsistentHashingStrategy;
 import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
@@ -20,7 +19,6 @@ import static org.junit.jupiter.api.Assertions.*;
  * replication, and consistency all pass their own tests, this confirms
  * they're wired together correctly in Cluster.
  */
-@Disabled("Disabled until trainee completes the required TODO files")
 class ClusterTest {
 
     private final ReplicationManager replicationManager = new ReplicationManager();
