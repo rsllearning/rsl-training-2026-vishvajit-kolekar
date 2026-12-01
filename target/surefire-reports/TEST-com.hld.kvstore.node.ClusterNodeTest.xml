@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.hld.kvstore.node.ClusterNodeTest" time="0.001" tests="9" errors="0" skipped="9" failures="0">
+  <properties/>
+  <testcase name="putOverwritesExistingValue" classname="com.hld.kvstore.node.ClusterNodeTest" time="0.0">
+    <skipped message="Disabled until trainee completes the required TODO files"/>
+  </testcase>
+  <testcase name="unreachableNodeThrowsOnDelete" classname="com.hld.kvstore.node.ClusterNodeTest" time="0.0">
+    <skipped message="Disabled until trainee completes the required TODO files"/>
+  </testcase>
+  <testcase name="putThenGetReturnsTheStoredValue" classname="com.hld.kvstore.node.ClusterNodeTest" time="0.0">
+    <skipped message="Disabled until trainee completes the required TODO files"/>
+  </testcase>
+  <testcase name="getOnMissingKeyReturnsEmpty" classname="com.hld.kvstore.node.ClusterNodeTest" time="0.0">
+    <skipped message="Disabled until trainee completes the required TODO files"/>
+  </testcase>
+  <testcase name="deleteRemovesTheKey" classname="com.hld.kvstore.node.ClusterNodeTest" time="0.0">
+    <skipped message="Disabled until trainee completes the required TODO files"/>
+  </testcase>
+  <testcase name="sizeReflectsNumberOfStoredKeys" classname="com.hld.kvstore.node.ClusterNodeTest" time="0.0">
+    <skipped message="Disabled until trainee completes the required TODO files"/>
+  </testcase>
+  <testcase name="healedNodeWorksAgainAfterBeingUnreachable" classname="com.hld.kvstore.node.ClusterNodeTest" time="0.0">
+    <skipped message="Disabled until trainee completes the required TODO files"/>
+  </testcase>
+  <testcase name="unreachableNodeThrowsOnGet" classname="com.hld.kvstore.node.ClusterNodeTest" time="0.0">
+    <skipped message="Disabled until trainee completes the required TODO files"/>
+  </testcase>
+  <testcase name="unreachableNodeThrowsOnPut" classname="com.hld.kvstore.node.ClusterNodeTest" time="0.0">
+    <skipped message="Disabled until trainee completes the required TODO files"/>
+  </testcase>
+</testsuite>
