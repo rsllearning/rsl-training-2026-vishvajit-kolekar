@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.hld.kvstore.node.ClusterNodeTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 0, Errors: 0, Skipped: 9, Time elapsed: 0.001 s -- in com.hld.kvstore.node.ClusterNodeTest

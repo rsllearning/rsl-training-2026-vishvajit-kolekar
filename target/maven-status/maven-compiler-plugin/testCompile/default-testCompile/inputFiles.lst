@@ -1,0 +1,9 @@
+/Users/ishant.bisen/Downloads/kv-store-template/src/test/java/com/hld/kvstore/cluster/ClusterTest.java
+/Users/ishant.bisen/Downloads/kv-store-template/src/test/java/com/hld/kvstore/consistency/APConsistencyStrategyTest.java
+/Users/ishant.bisen/Downloads/kv-store-template/src/test/java/com/hld/kvstore/consistency/CPConsistencyStrategyTest.java
+/Users/ishant.bisen/Downloads/kv-store-template/src/test/java/com/hld/kvstore/node/ClusterNodeTest.java
+/Users/ishant.bisen/Downloads/kv-store-template/src/test/java/com/hld/kvstore/partition/PartitionSimulatorTest.java
+/Users/ishant.bisen/Downloads/kv-store-template/src/test/java/com/hld/kvstore/replication/ReplicationManagerTest.java
+/Users/ishant.bisen/Downloads/kv-store-template/src/test/java/com/hld/kvstore/ring/ConsistentHashingStrategyTest.java
+/Users/ishant.bisen/Downloads/kv-store-template/src/test/java/com/hld/kvstore/ring/HashingStrategyComparisonTest.java
+/Users/ishant.bisen/Downloads/kv-store-template/src/test/java/com/hld/kvstore/ring/NaiveHashingStrategyTest.java
