@@ -1,0 +1,63 @@
+type Employee {
+  id: ID
+  name: String
+  age: Int
+  location: String
+}
+
+input EmployeeDto {
+  name: String
+  age: Int
+  location: String
+}
+
+type Student {
+  id: Int
+  name: String
+  email: String
+  courses: [Course]
+  enrollments: [Enrollment]
+}
+
+type Course {
+  id: Int
+  name: String
+  students: [Student]
+  instructor: Instructor
+}
+
+type Instructor {
+  id: Int
+  name: String
+}
+
+type Enrollment {
+  id: Int
+  student: Student
+  course: Course
+}
+
+input StudentInput {
+  name: String
+  email: String
+}
+
+type Query {
+    getEmployee(id: Int): Employee,
+    getAllEmployee: [Employee]
+    getStudents: [Student]
+    getStudent(id: Int!): Student
+    getCourses: [Course]
+    getCourse(id: Int!): Course
+    getCoursesByStudent(studentId: Int!): [Course]
+    getEnrollments: [Enrollment]
+    getInstructors: [Instructor]
+}
+
+type Mutation {
+    addEmployee(employee: EmployeeDto): String
+    addStudent(student: StudentInput!): Student
+    updateStudent(id: Int!, student: StudentInput!): Student
+    enrollStudent(studentId: Int!, courseId: Int!): Enrollment
+    removeEnrollment(id: Int, studentId: Int, courseId: Int): String
+}
